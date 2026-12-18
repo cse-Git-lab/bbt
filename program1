@@ -2,8 +2,7 @@
 int main()
 int a=20;
 int b=30;
-int c=40;
-int sum=a+b+c;
+int sum=a+b;
 printf("%d",sum);
 return 0;
 
